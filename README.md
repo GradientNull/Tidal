@@ -1,5 +1,5 @@
 
-# Tidal
+# TidalFlow
 
 A simple byte-level Byte Pair Encoding (BBPE) tokenizer written in Python.
 
