@@ -6,7 +6,7 @@ A simple byte-level Byte Pair Encoding (BBPE) tokenizer written in Python.
 ## Installation
 
 ```bash
-pip install tidal
+pip install tidalflow
 ```
 
 ## Usage
@@ -14,7 +14,7 @@ pip install tidal
 ```python
 import tidal
 
-text = "Hello Tidal!"
+text = "Hello TidalFlow!"
 
 tidal.train(text, num_merges=10)
 
