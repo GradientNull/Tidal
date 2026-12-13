@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "tidal"
+name = "TidalFlow"
 version = "0.1.0"
 description = "A simple byte-level BPE tokenizer."
 readme = "README.md"
