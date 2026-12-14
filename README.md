@@ -16,7 +16,7 @@ import tidal
 
 ## Documentation
 
-### 1. `train(text, num_merges=100)`
+### 1. `train(text, num_merges=10)`
 
 Trains the tokenizer on the provided text using BPE.
 
