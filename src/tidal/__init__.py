@@ -5,5 +5,6 @@ from .tokenizer import (
     tokenize,
     get_merges,
     get_vocab,
-    get_vocab_size
+    get_vocab_size,
+    creator
 )
