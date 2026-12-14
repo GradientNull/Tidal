@@ -103,3 +103,6 @@ def get_vocab():
 
 def get_vocab_size():
     return len(vocab)
+
+def creator():
+    return "Aarush Singh"
